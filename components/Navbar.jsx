@@ -19,8 +19,8 @@ export default function Navbar() {
     <nav className="bg-cream border-b border-warmgray sticky top-0 z-50">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
         {/* Logo */}
-        <Link href="/" className="font-display text-2xl text-espresso tracking-wide">
-          Pinch
+        <Link href="/" className="font-display text-2xl text-espresso tracking-wide leading-tight">
+          Pinch<span className="block text-xs font-sans font-semibold uppercase tracking-widest text-terracotta" style={{fontSize:"10px"}}>Bakery Cafe</span>
         </Link>
 
         {/* Desktop links */}

@@ -8,9 +8,10 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-3 gap-8">
         {/* Brand */}
         <div>
-          <p className="font-display text-2xl mb-3">Pinch</p>
+          <p className="font-display text-2xl mb-1">Pinch</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta mb-3">Bakery Cafe</p>
           <p className="text-sm text-cream/70 leading-relaxed">
-            Bagels, bowls, and quality coffee.<br />
+            Ciabatta sandwiches, bowls, and quality coffee.<br />
             258 Bethel Ave, Memphis TN 38107.<br />
             Halal only. Open daily.
           </p>
@@ -49,7 +50,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-cream/10 py-4 text-center">
-        <p className="text-xs text-cream/40">© {new Date().getFullYear()} Pinch Memphis</p>
+        <p className="text-xs text-cream/40">© {new Date().getFullYear()} Pinch Bakery Cafe, Memphis</p>
       </div>
     </footer>
   );

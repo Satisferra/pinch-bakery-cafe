@@ -1,5 +1,5 @@
 /**
- * PINCH MENU DATA
+ * PINCH BAKERY CAFE — MENU DATA
  *
  * This is the single source of truth for all menu items.
  * Update prices, descriptions, and items here — changes appear
@@ -13,9 +13,9 @@
 export const menu = {
   categories: [
     {
-      id: "bagels",
-      name: "Bagels",
-      description: "All bagels come with a cream cheese base, toasted to order.",
+      id: "sandwiches",
+      name: "Sandwiches",
+      description: "All sandwiches are served on a toasted ciabatta roll with a cream cheese base, made to order.",
       items: [
         {
           name: "Classic Ham & Cheese",
@@ -29,7 +29,7 @@ export const menu = {
         },
         {
           name: "The Memphis",
-          description: "Cream cheese, smoked turkey, cheddar, pickles, hot honey, coleslaw. A Southern twist on a Scandinavian bagel.",
+          description: "Cream cheese, smoked turkey, cheddar, pickles, hot honey, coleslaw. A Southern twist on a Scandinavian ciabatta.",
           price: 13,
           badge: "signature",
         },
@@ -182,7 +182,7 @@ export const hours = {
 
 // Location — used by MapEmbed, Footer, and schema markup
 export const location = {
-  name: "Pinch",
+  name: "Pinch Bakery Cafe",
   address: "258 Bethel Ave",
   city: "Memphis",
   state: "TN",

@@ -11,7 +11,7 @@ export default function ConceptStatement() {
           Something different for this neighbourhood.
         </h2>
         <p className="text-espresso/70 text-lg leading-relaxed mb-4">
-          Pinch is a Scandinavian-style café in the heart of the Pinch District. Simple, honest food made with good ingredients — loaded bagels, fresh grain bowls, quality espresso.
+          Pinch Bakery Cafe is a Scandinavian-style café in the heart of the Pinch District. Simple, honest food made with good ingredients — ciabatta sandwiches, fresh grain bowls, quality espresso.
         </p>
         <p className="text-espresso/70 text-lg leading-relaxed">
           We are halal only, built for hospital workers, locals, and anyone who wants a real lunch in a neighbourhood that deserves one.

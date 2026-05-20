@@ -4,10 +4,10 @@ import Link from "next/link";
 const featured = [
   {
     name: "The Memphis",
-    description: "Smoked turkey, cheddar, pickles, hot honey, coleslaw — a Southern twist on a Scandinavian bagel.",
+    description: "Smoked turkey, cheddar, pickles, hot honey, coleslaw — a Southern twist on a Scandinavian ciabatta.",
     price: "$13",
     image: "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=600&q=80",
-    alt: "The Memphis signature bagel",
+    alt: "The Memphis signature ciabatta sandwich",
     badge: "Signature",
   },
   {
